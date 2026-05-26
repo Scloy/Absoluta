@@ -1,0 +1,145 @@
+/* 
+   Devon Stank Design System
+   Source: https://devonstank.com/
+   Extracted on: 2026-05-04
+*/
+
+:root {
+    /* Absoluta Color Palette (Primary) */
+    --color-primary: #CDA26F; /* Absoluta Gold */
+    --color-bg: #4A3832;      /* Absoluta Deep Brown */
+    --color-bg-dark: #362925; /* Darker accent */
+    --color-text: #EADAC2;    /* Pearl Light */
+    --color-text-muted: rgba(234, 218, 194, 0.7);
+
+    /* Original Devon Stank Accents (Optional) */
+    --color-copper-devon: #c99b67;
+    --color-black: #000000;
+    --color-white: #ffffff;
+
+    /* Typography */
+    /* Note: Originals are adobe-garamond-pro and proxima-nova. 
+       Using Google Font alternatives: Playfair Display and Montserrat. */
+    --font-heading: 'adobe-garamond-pro', 'Playfair Display', serif;
+    --font-body: 'proxima-nova', 'Montserrat', 'Inter', sans-serif;
+
+    --font-size-xs: 11px;
+    --font-size-sm: 12px;
+    --font-size-base: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 32px;
+    --font-size-2xl: 48px;
+    --font-size-3xl: 64px;
+
+    --letter-spacing-nav: 0.2em;
+    --letter-spacing-btn: 2px;
+    --letter-spacing-heading: 0.02em;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 8rem;
+
+    /* Borders & Effects */
+    --border-width: 2px;
+    --border-radius: 0px;
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Global Base */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    margin-top: 0;
+    letter-spacing: var(--letter-spacing-heading);
+}
+
+/* Typography Utilities */
+.text-copper { color: var(--color-primary); }
+.text-uppercase { text-transform: uppercase; }
+.tracking-widest { letter-spacing: var(--letter-spacing-nav); }
+
+/* Components */
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: transparent;
+    border: var(--border-width) solid var(--color-primary);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-btn);
+    text-decoration: none;
+    cursor: pointer;
+    transition: var(--transition-base);
+    border-radius: var(--border-radius);
+}
+
+.btn:hover {
+    background: var(--color-white);
+    border-color: var(--color-white);
+    color: var(--color-black);
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: var(--color-black);
+}
+
+.btn-primary:hover {
+    background: var(--color-white);
+    border-color: var(--color-white);
+    color: var(--color-black);
+}
+
+/* Navigation */
+.nav-link {
+    font-family: var(--font-body);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    color: var(--color-text);
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-nav);
+    text-decoration: none;
+    transition: var(--transition-base);
+}
+
+.nav-link:hover {
+    color: var(--color-primary);
+}
+
+/* Hero Section Style */
+.hero {
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+    background-color: var(--color-bg);
+    /* Note: Add background image with subtle blue glow/vignette */
+}
+
+.hero h1 {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-md);
+}
+
+.hero p {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-muted);
+    max-width: 800px;
+    margin: 0 auto var(--spacing-lg);
+}
